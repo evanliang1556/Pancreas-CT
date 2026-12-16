@@ -1,0 +1,7 @@
+dicom2nifti
+matplotlib
+nibabel
+numpy
+scikit-image
+scikit-learn
+tensorflow
