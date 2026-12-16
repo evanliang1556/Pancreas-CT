@@ -1,4 +1,4 @@
-# Pancreatic Cancer Image Classification
+# Pancreas CT
 
 An exploratory Python project that trains a 3D convolutional neural network to distinguish imaging volumes labeled as pancreatic cancer from control volumes. The repository contains the pipeline code. Imaging data, trained weights, and clinical validation results are outside the scope of this repository.
 
